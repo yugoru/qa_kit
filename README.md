@@ -1,5 +1,7 @@
 # 🧪 QA Kit — локальная учебная лаборатория для миддл-тестировщиков
 
+> **In English.** QA Kit is a local practice lab for middle QA engineers. It runs in Docker and gives you REST, GraphQL, gRPC, SOAP and WebSocket services with Kafka, PostgreSQL, Kibana, Prometheus, Grafana and Jaeger. Documentation is in Russian.
+
 **QA Kit** — это полностью локальный, Docker-based стенд для обучения миддл-тестировщиков современным технологиям. Создан специально для курса **«Инженер по тестированию Middle»** от Юлии Горшковой.
 
 Студент разворачивает лабораторию одной командой и получает доступ к мини-инфраструктуре, максимально приближённой к реальной:
@@ -118,6 +120,18 @@ qa_kit/
 * 🇷🇺 Курс Middle QA в рублях: [https://ermita.one/courses/inzhener-po-testirovaniju-middle/](https://ermita.one/courses/inzhener-po-testirovaniju-middle/)
 * 🇪🇺 Курс Middle QA в евро: [https://gradebuilder.tech/courses/inzhener-po-testirovaniju-middle/](https://gradebuilder.tech/courses/inzhener-po-testirovaniju-middle/)
 * 📨 Telegram-канал проекта: [https://t.me/qahacking](https://t.me/qahacking)
+
+---
+
+#  Другие инструменты для QA
+
+- [aiqa-triage](https://github.com/yugoru/aiqa-triage) - ИИ-триаж падений автотестов по JUnit XML и Allure
+- [qa-agent-harness](https://github.com/yugoru/qa-agent-harness) - готовая обвязка AI-агентов для репозитория автотестов
+- [qaguru-ai-autotests-template](https://github.com/yugoru/qaguru-ai-autotests-template) - шаблон автотестов UI + API для работы с AI-агентом
+- [qa-ai-lab](https://github.com/yugoru/qa-ai-lab) - локальная LLM и генераторы тест-кейсов
+- [QA_RAG_Studio](https://github.com/yugoru/QA_RAG_Studio) - учебный RAG: ассистент по вашим документам
+- [allure-styleguide-ru](https://github.com/yugoru/allure-styleguide-ru) - стайлгайд и линтер Allure-отчётов на русском
+- [QA_Postman_Utils](https://github.com/yugoru/QA_Postman_Utils) - Postman-скрипты: ИНН, СНИЛС, карты, счета
 
 ---
 
